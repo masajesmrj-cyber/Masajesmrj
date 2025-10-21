@@ -1,0 +1,9 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Node / herramientas locales
+node_modules/
+dist/
+build/
+.env
